@@ -17,4 +17,4 @@ permissions:
 
 jobs:
   ci:
-    uses: simonerigoni/github/.github/workflows/python-uv-ci.yml@b40071710b2343ed80815f6ddefce8d1e32c9718 # v1.3
+    uses: simonerigoni/github/.github/workflows/python-uv-ci.yml@7b7b4a8a6bfc5c676e58119d083bd1bf43a4dcb9 # v1.5
