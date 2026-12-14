@@ -18,12 +18,12 @@ Setup for this examples: let's generates random integers and let's suppose that 
 | ERROR    | Due to a more serious problem, the software has not been able to perform some function                                                        |
 | CRITICAL | A serious error, indicating that the program itself may be unable to continue running                                                         |
 
-## Software and libraries
+## Software and Libraries
 
 This project uses Python 3.15 and the most important packages are:
 
-* [logging](https://docs.python.org/3/library/logging.html)
-* [sqlite3](https://docs.python.org/3/library/sqlite3.html)
+- [logging](https://docs.python.org/3/library/logging.html)
+- [sqlite3](https://docs.python.org/3/library/sqlite3.html)
 
 ## Local configuration
 
@@ -46,7 +46,7 @@ Alternatively you can still run `.\my_scripts\Test.ps1`.
 
 To run a single test: `uv run pytest tests/test_sqlite_handler.py`.
 
-## Code styling
+## Code Quality
 
 Code is linted and formatted with [ruff](https://docs.astral.sh/ruff/): `uv run ruff check --fix .` and `uv run ruff format .`.
 
@@ -68,7 +68,7 @@ The module SQLiteHandler.py can be also run with `python SQLiteHandler.py` to te
 
 In the [TODO.md](TODO.md) file you can find the list of tasks and ongoing activities.
 
-## Licensing and acknowledgements
+## Licensing and Acknowledgements
 
 Have a look at [LICENSE.md](LICENSE.md) and many thanks to Yarin Kessler for [file_sqlite_handler.py](https://gist.github.com/ykessler/2662203#file_sqlite_handler.py). Also thanks to Corey Schafer for this fantastic video [Python Tutorial: Logging Advanced - Loggers, Handlers, and Formatters](https://www.youtube.com/watch?v=jxmzY9soFXg&t=42s).
 
