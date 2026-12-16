@@ -40,11 +40,9 @@ The PowerShell helpers in `my_scripts/` are leftover legacy wrappers (pip, autop
 
 ## Testing
 
-Run tests with `uv run pytest`.
+Tests are implemented using `pytest` and coverage is tracked with `pytest-cov`. See [tests/TESTS.md](tests/TESTS.md) for how to run them and what each test file covers; the coverage report is in [tests/COVERAGE.md](tests/COVERAGE.md).
 
 Alternatively you can still run `.\my_scripts\Test.ps1`.
-
-To run a single test: `uv run pytest tests/test_sqlite_handler.py`.
 
 ## Code Quality
 
