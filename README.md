@@ -38,17 +38,27 @@ uv run pytest
 
 The PowerShell helpers in `my_scripts/` are leftover legacy wrappers (pip, autopep8, pycodestyle) and are kept only because they are not simple uv/ruff/pytest wrappers.
 
+## Code Quality
+
+Code quality is maintained through automated checks and linting using pre-commit.
+
+Pre-commit is a framework for managing and maintaining multi-language pre-commit hooks. A pre-commit hook is a script that runs before a commit operation in a version control system. This allows to shift left code quality checks and remediations. You can change the hooks by updating the file `.pre-commit-config.yaml`.
+
+To trigger the pre-commit hooks without an actual commit you can run `pre-commit run --all-files -v`.
+
+It is also possible to run manually the individual tools:
+
+- `uv run ruff check --fix`
+- `uv run ruff format .`
+- `uv run pyright .`
+
+The PowerShell helpers in `my_scripts/` still invoke autopep8 and pycodestyle as leftover legacy wrappers; prefer ruff.
+
 ## Testing
 
 Tests are implemented using `pytest` and coverage is tracked with `pytest-cov`. See [tests/TESTS.md](tests/TESTS.md) for how to run them and what each test file covers; the coverage report is in [tests/COVERAGE.md](tests/COVERAGE.md).
 
 Alternatively you can still run `.\my_scripts\Test.ps1`.
-
-## Code Quality
-
-Code is linted and formatted with [ruff](https://docs.astral.sh/ruff/): `uv run ruff check --fix .` and `uv run ruff format .`.
-
-The PowerShell helpers in `my_scripts/` still invoke autopep8 and pycodestyle as leftover legacy wrappers; prefer ruff.
 
 ## Running the code
 
@@ -72,4 +82,4 @@ Have a look at [LICENSE.md](LICENSE.md) and many thanks to Yarin Kessler for [fi
 
 ## Outro
 
-I hope this repository was interesting and thank you for taking the time to check it out. On my Medium you can find a more in depth [story](https://medium.com/@simone-rigoni01/logging-with-logging-in-python-d3d8eb9a155a) and on my Blogspot you can find the same [post](https://simonerigoni01.blogspot.com/) in Italian. Let me know if you have any question and if you like the content that I create feel free to [buy me a coffee](https://www.buymeacoffee.com/simonerigoni).
+I hope this repository was interesting and thank you for taking the time to check it out. On my website you can find an [article](https://www.simonerigoni.net/) about it, on Medium a [story](https://medium.com/@simone-rigoni01/logging-with-logging-in-python-d3d8eb9a155a) and on my Blogspot you can find the same [post](https://simonerigoni01.blogspot.com/) in Italian. Let me know if you have any question and if you like the content that I create feel free to [buy me a coffee](https://www.buymeacoffee.com/simonerigoni).
